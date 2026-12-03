@@ -4,8 +4,7 @@
 import os
 from pathlib import Path
 
-# Draft wording — will be tightened before submission.
-ENTRY = "One pound of ripe bananas, sugar, butter, eggs and flour, baked until golden and soft."
+ENTRY = "Mash 1 lb of bananas black enough to keep secrets with sugar, butter, two eggs and flour; bake 50 minutes — a cake so moist, dry cakes complain."
 
 
 def main() -> None:
